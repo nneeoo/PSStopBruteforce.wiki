@@ -33,9 +33,9 @@ The following is a list of commands which are available for you to use once you 
 | Command                                                  |Description|
 |----------------------------------------------------------|-----------|
 | [Stop-Bruteforce](https://github.com/nneeoo/PSStopBruteforce/wiki/Stop-Bruteforce)                 |Read Windows Event Log, search for Audit Failure. Adds ip adresses of attackers to deny firewall rule.|
-| [Get-Bruteforce](/Get-Bruteforce.md)                     |Read Windows Event Log, search for Audit Failure and Audit success anonimous logon events. Return array of BruteStatistics.|
-| [Protect-FromBruteforce](/Protect-FromBruteforce.md)     |Read Windows Event Log, search for Audit Seccess. Add ip adresses of non anonimous users to default firewall rules.|
-| [Unprotect-FromBruteforce](/Unprotect-FromBruteforce.md) |Reset remote scope of default firewall rules for SMB, WinRM or RDP back to ANY.|
+| [Get-Bruteforce](https://github.com/nneeoo/PSStopBruteforce/wiki/Get-Bruteforce)                     |Read Windows Event Log, search for Audit Failure and Audit success anonimous logon events. Return array of BruteStatistics.|
+| [Protect-FromBruteforce](https://github.com/nneeoo/PSStopBruteforce/wiki/Protect-FromBruteforce)     |Read Windows Event Log, search for Audit Seccess. Add ip adresses of non anonimous users to default firewall rules.|
+| [Unprotect-FromBruteforce](https://github.com/nneeoo/PSStopBruteforce/wiki/Unprotect-FromBruteforce) |Reset remote scope of default firewall rules for SMB, WinRM or RDP back to ANY.|
 
 
 ## Change log
