@@ -1,5 +1,5 @@
 Welcome to the PSStopBruteforce wiki!
-![headimg](Assets/Head.png "ExampleUsage")
+![headimg](https://github.com/nneeoo/PSStopBruteforce/blob/master/Assets/Head.png "ExampleUsage")
 
 The **PSStopBruteforce** modules to stop bruteforce attack on SMB, RDP and WinRm.
 
