@@ -1,5 +1,3 @@
-# Protect-FromBruteforce
-
 The script checks the logs and adds the ip address to the firewall rule depending on the specified parameters.
 The Protect-FromBruteforce cmdlet returns the instances of IPAddress that match the search parameters.
 
