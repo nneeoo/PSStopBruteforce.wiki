@@ -1,6 +1,7 @@
 # Protect-FromBruteforce
 
 The script checks the logs and adds the ip address to the firewall rule depending on the specified parameters.
+The Protect-FromBruteforce cmdlet returns the instances of IPAddress that match the search parameters.
 
 ``` Powershell
 Protect-FromBruteforce
@@ -30,25 +31,25 @@ _Whatif_ shows the result of execution without creating or changing firewall rul
 
 ## Examples
 
-#### Example 1: information Output
+#### Example 1: Simple
 
-The module displays ip addresses that have had at least one successful login in the last 24 hours
+It displays IP addresses that have had at least one successful login in the last 24 hours and adds them to the default RDP firewall rule.
 
 ``` Powershell
 Protect-FromBruteforce
 ```
 
-#### Example 2: Output information with parameters
+#### Example 2: With parameters
 
-The module adds outputs
+It displays IP addresses that have had at least one successful login in the last hour and adds them to the default RDP firewall rule.
+
 ``` Powershell
 Protect-FromBruteforce -Attempts 1 -Last 1
-
 ``` 
 
-#### Example 3: RDP, SMB, and WinRM Protection
+#### Example 3: Add IP address into RDP, SMB, and WinRM firewall rules
 
-The module adds ip addresses with at least one successful login in the last 24 hours to the standard rules of the remote desktop firewall, SMB, and WinRM.
+It displays IP addresses that have had at least one successful login in the last 24 hours and adds them to the default RDP, WinRm and SMB firewall rule.
 
 ```Powershell
 Protect-FromBruteforce -RDP -SMB -WinRM
