@@ -1,5 +1,3 @@
-# Unprotect-FromBruteforce
-
 The module resets the Remote Address settings for standard firewall rules.
 
 ``` Powershell
