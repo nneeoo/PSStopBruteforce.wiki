@@ -4,27 +4,13 @@ Welcome to the PSStopBruteforce wiki!
 The **PSStopBruteforce** modules to stop bruteforce attack on SMB, RDP and WinRm.
 
 
+
 ## Installation
 
-### From Source
-
-To manually install the module,
-download the source code and unzip the contents to the directory for powershell 5.1:
 ```
-$env:ProgramFiles\WindowsPowerShell\Modules
+Install-Module -Name StopBruteforce
 ```
 
-Or for Powershell 7:
-```
-$env:ProgramFiles\PowerShell\7\Modules
-```
-
-
-## Requirements
-
-* The minimum Windows Management Framework (PowerShell) version required is 5.1
-or higher.
-* Target machine must be running Windows Server 2012 R2 or later.
 
 ## List of commands and examples
 The following is a list of commands which are available for you to use once you follow the steps in Installation
