@@ -41,15 +41,15 @@ Protect-FromBruteforce
 #### Example 2: Output information with parameters
 
 The module adds outputs
-"'Powershell
+``` Powershell
 Protect-FromBruteforce -Attempts 1 -Last 1
-`
 
 ``` 
 
 #### Example 3: RDP, SMB, and WinRM Protection
 
 The module adds ip addresses with at least one successful login in the last 24 hours to the standard rules of the remote desktop firewall, SMB, and WinRM.
+
 ```Powershell
 Protect-FromBruteforce -RDP -SMB -WinRM
 ````
