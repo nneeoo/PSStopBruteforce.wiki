@@ -1,5 +1,3 @@
-# Stop-Bruteforce
-
 The script checks the logs and blocks the ip address depending on the specified parameters. The Protect-FromBruteforce cmdlet returns the instances of IPAddress that match the search parameters.
 
 ``` Powershell
