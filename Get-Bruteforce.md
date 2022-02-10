@@ -1,5 +1,3 @@
-# Get-Bruteforce
-
 The script checks logs and displays statistics and IP addresses of attackers depending on the specified parameters.
 Cmdlet returns the instances of IPAddress that match the search parameters.
 
