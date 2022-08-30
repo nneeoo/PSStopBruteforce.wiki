@@ -24,7 +24,7 @@ _Whatif_ shows the result of execution without creating or changing firewall rul
 ## Examples
 
 #### Example 1: blocking attackers
-Skrit will block all ip addresses that have made a mistake in entering a username or password 10 times in the last hour.
+Script will block all ip addresses that have made a mistake in entering a username or password 10 times in the last hour.
 
 ``` Powershell
 Stop-Bruteforce -Attempts 10 -Last 1
@@ -32,7 +32,7 @@ Stop-Bruteforce -Attempts 10 -Last 1
 
 #### Example 2: Blocking attackers with clearing firewall rules
 
-Skrit blocks all ip addresses that have made a mistake in entering a username or password 10 times in the last hour and clears the list of previously blocked IP addresses.
+Script blocks all ip addresses that have made a mistake in entering a username or password 10 times in the last hour and clears the list of previously blocked IP addresses.
 
 ``` Powershell
 Stop-Bruteforce -Attempts 10 -Last 1 -Expire
