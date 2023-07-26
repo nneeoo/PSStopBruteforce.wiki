@@ -5,7 +5,7 @@ Cmdlet returns the instances of IPAddress that match the search parameters.
 Get-Bruteforce
 [-Attemts <int>]
 [-Last <float>]
-[-Include Anonymous Logon]
+[-IncludeAnonymousLogon]
 ```
 
 # Description
