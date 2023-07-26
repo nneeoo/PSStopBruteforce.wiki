@@ -5,7 +5,7 @@ Unprotect-FromBruteforce
 [-SMB]
 [-RDP]
 [-WinRM]
-[-What If]
+[-WhatIf]
 ```
 
 # Description
